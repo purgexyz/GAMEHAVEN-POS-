@@ -1,0 +1,28 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / IntelliJ
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# App-specific runtime paths
+Records/Sales/*
+!Records/Sales/.gitkeep
+Records/Receipts/*
+!Records/Receipts/.gitkeep
+Records/Orders/*
+!Records/Orders/.gitkeep
